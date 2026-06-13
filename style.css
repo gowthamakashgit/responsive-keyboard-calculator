@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4e627e,#314e8b);
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.calculator-container{
+    width:500px;
+    max-width:100%;
+    background:rgb(36, 35, 35);
+    padding:20px;
+    border-radius:20px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+#input{
+    grid-column:span 4;
+    height:70px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    padding:10px;
+    font-size:28px;
+    text-align:right;
+    background:whitesmoke;
+}
+
+button{
+    height:60px;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.operator{
+    background:#ff9500;
+    color:white;
+}
+
+.evaluation{
+    background:#28a745;
+    color:white;
+}
+
+@media(max-width:600px){
+
+    .calculator-container{
+        width:100%;
+    }
+
+    button{
+        height:55px;
+        font-size:18px;
+    }
+
+    #input{
+        height:60px;
+        font-size:24px;
+    }
+}
